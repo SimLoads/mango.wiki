@@ -1,1 +1,1 @@
-Welcome to the mango wiki!
+# Welcome to the Mango Wiki!
