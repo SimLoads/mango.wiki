@@ -1,5 +1,6 @@
-## Current News:
+12/17/18
 
+Progress is coming along with mangoconfig, but my laptop's charger has died so now I have much less opportunity to code. That said, I'm still working on it, and some other things. Some problems have arisen in the Linux side of development, so I'm working on fixing them. Until then, stay tuned :)
 12/10/18
 
 Finally, mangoconfig has a use! Still working on allowing changes within Mango, but just wanted to get this update out so mangoconfig has a use. Very early alpha, allow me some time to improve it.
@@ -10,21 +11,21 @@ Hello! I'm back to developing. It's been a busy couple of weeks and I haven't re
 
 10/31/18
 
-Adding linux support as we speak. I mean, making Linux work. It works to some extent on Ubuntu Trusty, currently patching all the problems I can with Debian, which should theoretically iron out the bugs in Ubuntu too. More to come.
+Adding Linux support as we speak. I mean, making Linux work. It works to some extent on Ubuntu Trusty, currently patching all the problems I can with Debian, which should theoretically iron out the bugs in Ubuntu too. More to come.
 
 ++ 2 hours
 
-Linux updates have been pushed, they all work fine, theoretically. I haven't had a chance to test on Windows yet, so hopefully I haven't made mango unusable on Windows while allowing Linux to work. Cross OS support is difficult, cut me some slack
+Linux updates have been pushed, they all work fine, theoretically. I haven't had a chance to test on Windows yet, so hopefully, I haven't made mango unusable on Windows while allowing Linux to work. Cross OS support is difficult, cut me some slack
 
 10/21/18
 
-Today I discovered how bad mangocore actually is at doing it's job. Sure, it does it, but it's trash. Huge overhaul has been made, hopefully it helps fix a few errors with directory changes. Also I think it reduces the size of the file a bit but don't quote me on that one.
+Today I discovered how bad mangocore actually is at doing its job. Sure, it does it, but it's trash. A huge overhaul has been made, hopefully, it helps fix a few errors with directory changes. Also, I think it reduces the size of the file a bit but don't quote me on that one.
 
-Also I added a little thing to the append function that prints "Modified with Mango" when you start any file that has been modified. Plug myself much. That'll be something you can change with the configuration file, when I get around to making that a reality. 
+Also, I added a little thing to the append function that prints "Modified with Mango" when you start any file that has been modified. Plug myself much. That'll be something you can change with the configuration file when I get around to making that a reality. 
 
 10/18/18
 
-Hello all, still working on mango, I just have some schoolwork to complete for now, so updates may slow slightly. Feel free to dump any issues because I'll get right on them if any pop up, but general updates may be a little slower now :)
+Hello all, still working on mango, I just have some schoolwork to complete for now, so updates may slow slightly. Feel free to dump any issues because I'll get right on them if any appear, but general updates may be a little slower now :)
 
 10/16/18
 
@@ -34,6 +35,6 @@ Why does this repository have over 2,000,000 additions and deletions, you might 
 
 Recent testing has proved that Mango doesn't really work with Python 3.4 and most likely below. This is caused by some problems with directory variables, and they're being worked on. 
 
-Direct terminal input is now available! See below for correct usage.
+Direct terminal input is now available!
 
 Beware of entering incorrect directories - Mango is now configured to delete targets much more aggressively. While it shouldn't affect any of your files, be warned that anything in _any_ output_temp or output_final will be completely removed. 
