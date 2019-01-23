@@ -1,3 +1,7 @@
+01/23/19
+
+Hello Y'all! I'm back to working on Mango. I now have some actual plans to work on, however, my laptop is still broken and I have POD to work on. POD is the VR game I'm making for class, and it's taking up most of my time, but hey it means I'm finally learning C#. Anyway, construction on Mango will resume shortly. Just wanted to check in since I haven't since last year :p
+
 12/17/18
 
 Progress is coming along with mangoconfig, but my laptop's charger has died so now I have much less opportunity to code. That said, I'm still working on it, and some other things. Some problems have arisen in the Linux side of development, so I'm working on fixing them. Until then, stay tuned :)
